@@ -1,0 +1,4 @@
+interface:
+  display_name: "EmberGen Live"
+  short_description: "Workshop fire and smoke in the visible EmberGen scene"
+  default_prompt: "Use $embergen-live to adjust the current EmberGen effect with the viewport visible."

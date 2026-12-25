@@ -1,0 +1,4 @@
+interface:
+  display_name: "LiquiGen Live"
+  short_description: "Direct live liquid simulations and Blender handoffs"
+  default_prompt: "Use $liquigen-live to tune this liquid shot in the visible LiquiGen window."
